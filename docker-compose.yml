@@ -1,0 +1,7 @@
+services:
+  api:
+    build: .
+    image: inventarioapi-prod:${BUILD_NUMBER:-latest}
+    container_name: inventarioapi-prod
+    ports:
+      - "8088:8080"
